@@ -15,6 +15,9 @@ Coffee Spot aims to offer users valuable results based on their own perspective 
 * Location (Address)
 
 When logging onto the site a user has several options for interacting with our data. 
-New shops can be added with location and general environment data (wifi, seating, and food options). 
-The existing list of coffee shops can be view along with averages from user reviews for variables such as taste, seating, visual aesthetic, and study environment. 
-New reviews can be added for any given coffee shop with order and price data as well as any additional comments. 
+
+- New shops can be added with location and general environment data (wifi, seating, and food options). 
+
+- The existing list of coffee shops can be view along with averages from user reviews for variables such as taste, seating, visual aesthetic, and study environment. 
+
+- New reviews can be added for any given coffee shop with order and price data as well as any additional comments. 
