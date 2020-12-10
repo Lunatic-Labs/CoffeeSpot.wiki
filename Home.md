@@ -3,7 +3,7 @@
 ### Description
 Coffee Spot is designed to be a coffee shop search and review site for those interested in finding the best local spot that meets their needs. Coffee Spot allows users to find coffee shops that meet their expectations for more than just the coffee served. We hope to provide users with insight into a location's environment based on their visual aesthetic, seating options, and atmosphere for studying.
 
-![Homepage](https://ibb.co/1dZt8Dq)
+![Homepage](https://imgur.com/ZDrxnmF)
 
 ### Features
 Coffee Spot aims to offer users valuable results based on their own perspective of coffee culture. We provide an increasingly comprehensive list of local coffee shops with user-generated data on the following variables: 
